@@ -1,0 +1,19 @@
+{
+    "title": "Cancun Tourist Guide",
+    "welcome": "Welcome to the digital guide",
+    "login": "Login",
+    "logout": "Logout",
+    "login_title": "Login",
+    "register_title": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "login_button": "Login",
+    "register_button": "Register",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "see_details": "View details",
+    "places_title": "Landmarks",
+    "not_found": "Page not found",
+    "back_home": "Back to home",
+    "app_name": "Cancun Tourist Guide"
+}

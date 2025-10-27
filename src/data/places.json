@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Playa Delfines",
+    "description": "Conocida por su hermoso mirador y aguas turquesa.",
+    "coords": { "lat": 21.0701, "lng": -86.7761 }
+  },
+  {
+    "id": 2,
+    "name": "Zona Arqueológica El Rey",
+    "description": "Ruinas mayas en el corazón de la zona hotelera.",
+    "coords": { "lat": 21.0735, "lng": -86.7763 }
+  }
+]

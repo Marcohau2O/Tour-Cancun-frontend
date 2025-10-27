@@ -1,0 +1,19 @@
+{
+  "app_name": "Guía Turística de Cancún",
+  "title": "Guía Turística de Cancún",
+  "welcome": "Bienvenido a la guía digital",
+  "login": "Iniciar sesión",
+  "logout": "Cerrar sesión",
+  "login_title": "Iniciar sesión",
+  "register_title": "Crear cuenta",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "login_button": "Entrar",
+  "register_button": "Registrarse",
+  "no_account": "¿No tienes cuenta?",
+  "have_account": "¿Ya tienes cuenta?",
+  "see_details": "Ver detalles",
+  "places_title": "Lugares Emblemáticos",
+  "not_found": "Página no encontrada",
+  "back_home": "Volver al inicio"
+}
