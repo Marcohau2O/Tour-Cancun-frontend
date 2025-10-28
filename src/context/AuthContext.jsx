@@ -113,6 +113,7 @@ export function AuthProvider({ children }) {
     setToken(null);
     removeToken();
     sessionStorage.removeItem("user_email");
+    sessionStorage.removeItem("visitedPlaces");
 
     if (!silent) {
       Swal.fire({

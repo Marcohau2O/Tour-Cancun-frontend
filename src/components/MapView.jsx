@@ -22,15 +22,19 @@ export default function MapView({ places, user }) {
     }
   }, [location]);
 
-  // Detectar lugares cercanos y mostrar alerta
+  
   useEffect(() => {
     if (!user || !location) return;
+
+    const storedVisited = JSON.parse(sessionStorage.getItem("visitedPlaces")) || [];
 
     places.forEach((p) => {
       const dist = getDistanceKm(location.lat, location.lng, p.coords.lat, p.coords.lng);
 
-      if (dist <= 5 && !visited.includes(p.id)) {
+      if (dist <= 5 && !storedVisited.includes(p.id) && !visited.includes(p.id)) {
         setVisited((prev) => [...prev, p.id]);
+
+        sessionStorage.setItem("visitedPlaces", JSON.stringify([...storedVisited, p.id]));
 
         Swal.fire({
           title: `🏖️ Estás cerca de ${p.name}`,
@@ -51,14 +55,14 @@ export default function MapView({ places, user }) {
           `,
         }).then((r) => {
           if (r.isConfirmed) {
-            window.location.href = `/places/${p.id}`;
+            window.location.href = `/place/${p.id}`;
           }
         });
       }
     });
-  }, [location, user, places, visited]);
+  }, [location]);
 
-  if (!isLoaded) return <Loader />;
+  if (!isLoaded) return;
   if (error) return <p className="text-red-500 text-center mt-4">{error}</p>;
 
   return (
